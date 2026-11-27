@@ -505,6 +505,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-11-26",
       "categoria": "Servicios"
+    },
+    {
+      "id": 1795791518518,
+      "autor": "Santiago",
+      "descripcion": "Leche",
+      "monto": 86500,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-11-27",
+      "categoria": "Otros"
     }
   ]
 }
