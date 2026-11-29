@@ -516,6 +516,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-11-27",
       "categoria": "Otros"
+    },
+    {
+      "id": 1795989641014,
+      "autor": "Adriana",
+      "descripcion": "Tacos",
+      "monto": 122000,
+      "tipo": "mitad",
+      "porcentajeSantiago": 50,
+      "porcentajeAdriana": 50,
+      "fecha": "2026-11-29",
+      "categoria": "Comida"
     }
   ]
 }
