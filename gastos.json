@@ -527,6 +527,17 @@
       "porcentajeAdriana": 50,
       "fecha": "2026-11-29",
       "categoria": "Comida"
+    },
+    {
+      "id": 1795989659296,
+      "autor": "Adriana",
+      "descripcion": "Parqueadero",
+      "monto": 17250,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-11-29",
+      "categoria": "Transporte"
     }
   ]
 }
