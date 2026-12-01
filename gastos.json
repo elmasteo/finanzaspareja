@@ -538,6 +538,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-11-29",
       "categoria": "Transporte"
+    },
+    {
+      "id": 1796136781130,
+      "autor": "Santiago",
+      "descripcion": "Cámara Carro",
+      "monto": 659265,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-01",
+      "categoria": "Otros"
     }
   ]
 }
