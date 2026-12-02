@@ -549,6 +549,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-12-01",
       "categoria": "Otros"
+    },
+    {
+      "id": 1796239498103,
+      "autor": "Santiago",
+      "descripcion": "Micro SD",
+      "monto": 170000,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-02",
+      "categoria": "Otros"
     }
   ]
 }
