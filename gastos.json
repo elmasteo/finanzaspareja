@@ -560,6 +560,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-12-02",
       "categoria": "Otros"
+    },
+    {
+      "id": 1796239523022,
+      "autor": "Santiago",
+      "descripcion": "Mercado Ara",
+      "monto": 30650,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-02",
+      "categoria": "Hogar"
     }
   ]
 }
