@@ -571,6 +571,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-12-02",
       "categoria": "Hogar"
+    },
+    {
+      "id": 1796352224283,
+      "autor": "Adriana",
+      "descripcion": "Boxer",
+      "monto": 144900,
+      "tipo": "mitad",
+      "porcentajeSantiago": 50,
+      "porcentajeAdriana": 50,
+      "fecha": "2026-12-04",
+      "categoria": "Otros"
     }
   ]
 }
