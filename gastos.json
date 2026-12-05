@@ -582,6 +582,17 @@
       "porcentajeAdriana": 50,
       "fecha": "2026-12-04",
       "categoria": "Otros"
+    },
+    {
+      "id": 1796512923930,
+      "autor": "Adriana",
+      "descripcion": "Chaqueta",
+      "monto": 75000,
+      "tipo": "total",
+      "porcentajeSantiago": 50,
+      "porcentajeAdriana": 50,
+      "fecha": "2026-12-05",
+      "categoria": "Vestuario"
     }
   ]
 }
