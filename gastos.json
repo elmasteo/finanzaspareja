@@ -593,6 +593,17 @@
       "porcentajeAdriana": 50,
       "fecha": "2026-12-05",
       "categoria": "Vestuario"
+    },
+    {
+      "id": 1796650266924,
+      "autor": "Santiago",
+      "descripcion": "Recibo Luz",
+      "monto": 111850,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-07",
+      "categoria": "Servicios"
     }
   ]
 }
