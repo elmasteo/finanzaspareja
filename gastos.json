@@ -637,6 +637,17 @@
       "porcentajeAdriana": 50,
       "fecha": "2026-12-11",
       "categoria": "Comida"
+    },
+    {
+      "id": 1797006047006,
+      "autor": "Adriana",
+      "descripcion": "Certificado",
+      "monto": 23000,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-11",
+      "categoria": "Otros"
     }
   ]
 }
