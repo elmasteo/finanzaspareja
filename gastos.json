@@ -692,6 +692,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-12-12",
       "categoria": "Otros"
+    },
+    {
+      "id": 1797098398409,
+      "autor": "Santiago",
+      "descripcion": "Desayuno - Almuerzo",
+      "monto": 132800,
+      "tipo": "mitad",
+      "porcentajeSantiago": 50,
+      "porcentajeAdriana": 50,
+      "fecha": "2026-12-12",
+      "categoria": "Comida"
     }
   ]
 }
