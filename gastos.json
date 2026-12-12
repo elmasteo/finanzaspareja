@@ -681,6 +681,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-12-12",
       "categoria": "Otros"
+    },
+    {
+      "id": 1797095272779,
+      "autor": "Santiago",
+      "descripcion": "Lavada Carro",
+      "monto": 33000,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-12",
+      "categoria": "Otros"
     }
   ]
 }
