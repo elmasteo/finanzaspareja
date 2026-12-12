@@ -659,6 +659,17 @@
       "porcentajeAdriana": 50,
       "fecha": "2026-12-12",
       "categoria": "Otros"
+    },
+    {
+      "id": 1797040284803,
+      "autor": "Adriana",
+      "descripcion": "Listerinr",
+      "monto": 67060,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-12",
+      "categoria": "Otros"
     }
   ]
 }
