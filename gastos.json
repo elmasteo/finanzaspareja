@@ -670,6 +670,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-12-12",
       "categoria": "Otros"
+    },
+    {
+      "id": 1797040417774,
+      "autor": "Adriana",
+      "descripcion": "Banco",
+      "monto": 180000,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-12",
+      "categoria": "Otros"
     }
   ]
 }
