@@ -725,6 +725,17 @@
       "porcentajeAdriana": 50,
       "fecha": "2026-12-14",
       "categoria": "Comida"
+    },
+    {
+      "id": 1797218531462,
+      "autor": "Adriana",
+      "descripcion": "Manguera",
+      "monto": 52000,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-14",
+      "categoria": "Otros"
     }
   ]
 }
