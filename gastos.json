@@ -703,6 +703,17 @@
       "porcentajeAdriana": 50,
       "fecha": "2026-12-12",
       "categoria": "Comida"
+    },
+    {
+      "id": 1797206455015,
+      "autor": "Adriana",
+      "descripcion": "Mercado Ara",
+      "monto": 28040,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-14",
+      "categoria": "Hogar"
     }
   ]
 }
