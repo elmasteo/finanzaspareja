@@ -769,6 +769,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-12-15",
       "categoria": "Otros"
+    },
+    {
+      "id": 1797299222990,
+      "autor": "Adriana",
+      "descripcion": "Parqueadero",
+      "monto": 12000,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-15",
+      "categoria": "Transporte"
     }
   ]
 }
