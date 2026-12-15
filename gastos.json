@@ -736,6 +736,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-12-14",
       "categoria": "Otros"
+    },
+    {
+      "id": 1797299119783,
+      "autor": "Adriana",
+      "descripcion": "Almuerzo",
+      "monto": 85900,
+      "tipo": "total",
+      "porcentajeSantiago": 50,
+      "porcentajeAdriana": 50,
+      "fecha": "2026-12-15",
+      "categoria": "Comida"
     }
   ]
 }
