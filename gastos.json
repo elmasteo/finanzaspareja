@@ -780,6 +780,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-12-15",
       "categoria": "Transporte"
+    },
+    {
+      "id": 1797635903717,
+      "autor": "Santiago",
+      "descripcion": "Mercado Ara",
+      "monto": 57960,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-18",
+      "categoria": "Hogar"
     }
   ]
 }
