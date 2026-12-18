@@ -791,6 +791,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-12-18",
       "categoria": "Hogar"
+    },
+    {
+      "id": 1797636040073,
+      "autor": "Santiago",
+      "descripcion": "Gasolina",
+      "monto": 117811,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 57,
+      "porcentajeAdriana": 43,
+      "fecha": "2026-12-18",
+      "categoria": "Transporte"
     }
   ]
 }
