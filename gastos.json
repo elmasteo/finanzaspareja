@@ -802,6 +802,17 @@
       "porcentajeAdriana": 43,
       "fecha": "2026-12-18",
       "categoria": "Transporte"
+    },
+    {
+      "id": 1797741915486,
+      "autor": "Santiago",
+      "descripcion": "Recibo - Internet",
+      "monto": 84900,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-20",
+      "categoria": "Servicios"
     }
   ]
 }
