@@ -813,6 +813,17 @@
       "porcentajeAdriana": 53,
       "fecha": "2026-12-20",
       "categoria": "Servicios"
+    },
+    {
+      "id": 1798296722720,
+      "autor": "Santiago",
+      "descripcion": "Recibo - Gas",
+      "monto": 14890,
+      "tipo": "porcentaje",
+      "porcentajeSantiago": 47,
+      "porcentajeAdriana": 53,
+      "fecha": "2026-12-26",
+      "categoria": "Servicios"
     }
   ]
 }
